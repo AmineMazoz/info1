@@ -2,6 +2,7 @@
 
 > Document d'exploration (méthode *system design* : exigences → architecture → approfondissement → performance/fiabilité → compromis).
 > Date : 18 décembre 2026. Statut : **proposition à valider**.
+> **Mise à jour :** tu disposes d'Unreal Engine 5.8. Le choix du moteur et les compatibilités vérifiées sont dans [`propositions-unreal-5.8.md`](propositions-unreal-5.8.md), qui remplace la recommandation Godot ci-dessous. Le modèle physique (§3) reste valable.
 
 ---
 
