@@ -67,6 +67,7 @@
 - ✅ Tes propres données (3D Tiles, imagerie TMS) peuvent être **chargées directement depuis le disque**.
 - ✅ Les Photorealistic 3D Tiles de Google imposent l'affichage des crédits Google (conditions Google Maps). C'est un service en ligne, donc à exclure.
 - ⚠️ La FAQ Cesium affiche une liste de versions d'Unreal **périmée** (4.26–5.0). C'est le **changelog** qui fait foi (UE 5.6+, 5.8 inclus).
+- ➡️ Inventaire complet des terrains importables hors ligne (Fab, Copernicus, photogrammétrie, Gaea) : voir `terrains-offline.md`.
 
 ### 3.4 Unreal MCP + Claude Code (fonctionnement officiel)
 - ✅ Le serveur tourne **dans l'éditeur**, en local uniquement, **sans authentification**. Il est expérimental : les API peuvent changer.
